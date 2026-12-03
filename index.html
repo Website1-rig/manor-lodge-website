@@ -1,0 +1,397 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#173b30">
+<title>Manor Lodge | Independent Website Concept</title>
+<meta name="description" content="An independent website concept for Manor Lodge Guest House in New Germany, Pinetown.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --green:#173b30;
+  --deep:#102b23;
+  --gold:#b99a62;
+  --cream:#f7f4ed;
+  --white:#fff;
+  --ink:#252923;
+  --muted:#777b72;
+}
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
+body {
+  font-family:'DM Sans',sans-serif;
+  color:var(--ink);
+  background:var(--cream);
+  line-height:1.7;
+}
+a {text-decoration:none;color:inherit}
+button,input,select,textarea {font:inherit}
+.demo-banner {
+  background:#eadfc8;color:#493d29;
+  text-align:center;padding:9px 15px;
+  font-size:11px;letter-spacing:1px;
+}
+header {
+  background:var(--green);color:white;
+  padding:20px 7%;
+  display:flex;justify-content:space-between;
+  align-items:center;gap:20px;
+}
+.logo {font-family:'Playfair Display',serif;font-size:25px;line-height:1.2}
+.logo span {display:block;color:#d5bd8e;font:10px 'DM Sans',sans-serif;letter-spacing:3px;margin-top:5px}
+nav {display:flex;gap:25px;align-items:center;font-size:13px}
+nav a:hover {color:#d5bd8e}
+.nav-book {
+  border:1px solid var(--gold);padding:9px 17px;
+  color:#f0dfbd;
+}
+.hero {
+  min-height:620px;
+  background:linear-gradient(90deg,rgba(10,30,24,.86),rgba(10,30,24,.22)),
+  url('https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=2000&q=85') center/cover;
+  display:flex;align-items:center;padding:90px 9%;color:white;
+}
+.hero-content {max-width:650px}
+.eyebrow {color:#e0c995;letter-spacing:3px;font-size:11px;font-weight:700}
+h1,h2,h3 {font-family:'Playfair Display',serif;font-weight:500}
+h1 {font-size:clamp(43px,7vw,76px);line-height:1.1;margin:22px 0}
+.hero p {max-width:510px;color:#eee;font-size:16px}
+.actions {display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.btn {
+  display:inline-block;padding:13px 23px;
+  background:var(--gold);color:#17291f;
+  border:1px solid var(--gold);font-size:12px;
+  font-weight:700;letter-spacing:1px;cursor:pointer;
+}
+.btn-outline {background:transparent;color:white;border-color:#ddd}
+section {padding:90px 8%}
+.section-head {max-width:680px;margin:0 auto 45px;text-align:center}
+.section-head .eyebrow {color:#9a7b43}
+h2 {font-size:clamp(32px,4vw,46px);line-height:1.2;color:var(--green);margin:12px 0 18px}
+.section-head p,.intro p {color:var(--muted)}
+.intro {
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:65px;align-items:center;
+}
+.intro-image {
+  min-height:430px;
+  background:url('https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=1100&q=85') center/cover;
+}
+.intro-copy p {margin:15px 0;color:var(--muted)}
+.small-rule {width:55px;height:2px;background:var(--gold);margin:20px 0}
+.accommodation {background:#eeebe3}
+.cards {display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card {background:white}
+.card img {width:100%;height:230px;object-fit:cover;display:block}
+.card-body {padding:24px}
+.card h3 {font-size:23px;color:var(--green);margin-bottom:10px}
+.card p {font-size:13px;color:var(--muted)}
+.note {font-size:11px;color:#817b6d;margin-top:25px;text-align:center}
+.experience {
+  background:var(--green);color:white;text-align:center;
+}
+.experience h2 {color:white}
+.experience p {max-width:680px;margin:0 auto;color:#d8e0d9}
+.values {
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:25px;margin-top:45px;
+}
+.value {padding:25px;border-top:1px solid #789083}
+.value h3 {font-size:22px;color:#e0c995;margin-bottom:10px}
+.value p {font-size:13px}
+.location-grid {
+  display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;
+}
+.map-panel {
+  min-height:310px;background:#e5e1d7;
+  display:flex;flex-direction:column;justify-content:center;
+  align-items:center;text-align:center;padding:35px;
+}
+.map-panel .pin {font-size:35px}
+.map-panel p {color:var(--muted);font-size:13px;margin:10px}
+.location-copy p {color:var(--muted);margin:12px 0}
+.booking {background:#eeebe3}
+.booking-wrap {
+  max-width:850px;margin:auto;background:white;
+  padding:45px;box-shadow:0 12px 40px #1c302014;
+}
+.booking-wrap h2 {text-align:center}
+.booking-wrap>p {text-align:center;color:var(--muted);margin-bottom:30px}
+.form-grid {display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field {display:flex;flex-direction:column;gap:7px}
+.field.full {grid-column:1/-1}
+label {font-size:12px;font-weight:700;color:var(--green)}
+input,select,textarea {
+  width:100%;padding:13px;border:1px solid #dcded7;
+  background:#fff;color:var(--ink);border-radius:0;
+}
+textarea {min-height:105px;resize:vertical}
+.form-actions {display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:25px}
+.form-note {font-size:11px;color:var(--muted);text-align:center;margin-top:20px}
+footer {background:var(--deep);color:white;padding:55px 8% 25px}
+.footer-top {display:flex;justify-content:space-between;gap:35px;flex-wrap:wrap}
+footer h3 {font-size:25px;color:#e0c995}
+footer p {font-size:12px;color:#c1cbc4;max-width:430px;margin-top:10px}
+.footer-bottom {
+  border-top:1px solid #ffffff2b;margin-top:35px;
+  padding-top:20px;color:#aebbb2;font-size:10px;
+}
+.whatsapp-float {
+  position:fixed;right:20px;bottom:20px;
+  background:#207c50;color:white;padding:13px 18px;
+  border-radius:40px;font-size:12px;font-weight:700;
+  box-shadow:0 5px 20px #0003;z-index:10;
+}
+@media(max-width:800px) {
+  header {padding:18px 5%;flex-wrap:wrap}
+  nav {width:100%;overflow-x:auto;gap:18px;padding:8px 0}
+  nav a {white-space:nowrap}
+  .hero {min-height:570px;padding:75px 7%}
+  section {padding:70px 6%}
+  .intro,.location-grid {grid-template-columns:1fr;gap:30px}
+  .intro-image {min-height:300px}
+  .cards {grid-template-columns:1fr}
+  .card img {height:260px}
+  .values {grid-template-columns:1fr}
+  .booking-wrap {padding:28px 20px}
+}
+@media(max-width:520px) {
+  .form-grid {grid-template-columns:1fr}
+  .field.full {grid-column:auto}
+  .hero {min-height:540px}
+  .actions .btn {width:100%;text-align:center}
+}
+</style>
+</head>
+
+<body>
+
+<div class="demo-banner">
+  INDEPENDENT WEBSITE CONCEPT · NOT AN OFFICIAL MANOR LODGE WEBSITE
+</div>
+
+<header>
+  <a href="#" class="logo">Manor Lodge<span>GUEST HOUSE · PINETOWN</span></a>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#stay">Accommodation</a>
+    <a href="#location">Location</a>
+    <a href="#booking" class="nav-book">ENQUIRE</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">A HOSPITALITY WEBSITE CONCEPT</div>
+    <h1>A welcoming place to pause.</h1>
+    <p>An elegant digital introduction to Manor Lodge Guest House, in the heart of the New Germany area of Pinetown.</p>
+    <div class="actions">
+      <a href="#booking" class="btn">MAKE AN ENQUIRY</a>
+      <a href="#about" class="btn btn-outline">DISCOVER THE CONCEPT</a>
+    </div>
+  </div>
+</section>
+
+<section class="intro" id="about">
+  <div class="intro-image" role="img" aria-label="Illustrative property and garden photograph"></div>
+  <div class="intro-copy">
+    <div class="eyebrow">THE MANOR LODGE CONCEPT</div>
+    <h2>A more welcoming online experience.</h2>
+    <div class="small-rule"></div>
+    <p>This independent concept has been created to demonstrate how Manor Lodge could present its guest-house offering through a dedicated, modern website.</p>
+    <p>The aim is to make it easier for prospective guests to discover the property, find its location and make an enquiry from their phone or computer.</p>
+    <p>Property information, photographs and service details should be reviewed and approved by the business before any public launch.</p>
+  </div>
+</section>
+
+<section class="accommodation" id="stay">
+  <div class="section-head">
+    <div class="eyebrow">A PLACE TO STAY</div>
+    <h2>Accommodation presentation</h2>
+    <p>A sample of how accommodation could be showcased online, subject to confirmation of the actual rooms and facilities.</p>
+  </div>
+  <div class="cards">
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=800&q=80" alt="Illustrative bedroom photograph">
+      <div class="card-body">
+        <h3>Guest rooms</h3>
+        <p>A dedicated space to introduce the available guest rooms and their confirmed features.</p>
+      </div>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80" alt="Illustrative interior photograph">
+      <div class="card-body">
+        <h3>Interior spaces</h3>
+        <p>Showcase the property's spaces with accurate photographs and descriptions supplied by management.</p>
+      </div>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="Illustrative property photograph">
+      <div class="card-body">
+        <h3>Property gallery</h3>
+        <p>A visual gallery can help visitors understand the atmosphere and setting before enquiring.</p>
+      </div>
+    </article>
+  </div>
+  <p class="note">All accommodation photographs shown are illustrative stock images, not verified photographs of Manor Lodge. Room categories and facilities require owner confirmation.</p>
+</section>
+
+<section class="experience">
+  <div class="eyebrow">THE GUEST EXPERIENCE</div>
+  <h2>Information, presented beautifully.</h2>
+  <p>A well-structured website gives visitors a clear path from discovering a property to contacting the people who manage it. This section can be updated with verified guest information and approved content.</p>
+  <div class="values">
+    <div class="value">
+      <h3>Discover</h3>
+      <p>Give visitors a clear introduction to the guest house and its location.</p>
+    </div>
+    <div class="value">
+      <h3>Explore</h3>
+      <p>Present approved room photographs, facilities and important guest information.</p>
+    </div>
+    <div class="value">
+      <h3>Connect</h3>
+      <p>Make it simple for prospective guests to send an enquiry directly.</p>
+    </div>
+  </div>
+</section>
+
+<section id="location">
+  <div class="location-grid">
+    <div class="location-copy">
+      <div class="eyebrow">FIND US</div>
+      <h2>Located in New Germany, Pinetown.</h2>
+      <div class="small-rule"></div>
+      <p>Manor Lodge is publicly listed at 26 Bierbaum Street, The Wolds, New Germany, Pinetown, KwaZulu-Natal, South Africa.</p>
+      <p>This concept includes a location section to help visitors find the property and plan their journey.</p>
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=26+Bierbaum+Street+The+Wolds+New+Germany+Pinetown+South+Africa">VIEW DIRECTIONS</a>
+    </div>
+    <div class="map-panel">
+      <div class="pin">⌖</div>
+      <h3>Manor Lodge</h3>
+      <p>26 Bierbaum Street<br>The Wolds, New Germany<br>Pinetown, KwaZulu-Natal</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=26+Bierbaum+Street+The+Wolds+New+Germany+Pinetown+South+Africa" target="_blank" rel="noopener" class="btn">OPEN MAP</a>
+    </div>
+  </div>
+</section>
+
+<section class="booking" id="booking">
+  <div class="section-head">
+    <div class="eyebrow">GET IN TOUCH</div>
+    <h2>Make an enquiry</h2>
+    <p>A simple booking enquiry experience designed for guests using a phone or computer.</p>
+  </div>
+
+  <div class="booking-wrap">
+    <h2>Plan your stay</h2>
+    <p>Complete the details below to prepare an enquiry.</p>
+
+    <form id="bookingForm">
+      <div class="form-grid">
+        <div class="field">
+          <label for="guestName">Full name *</label>
+          <input id="guestName" required placeholder="Your full name">
+        </div>
+        <div class="field">
+          <label for="guestPhone">Contact number *</label>
+          <input id="guestPhone" type="tel" required placeholder="Your phone number">
+        </div>
+        <div class="field">
+          <label for="arrival">Arrival date *</label>
+          <input id="arrival" type="date" required>
+        </div>
+        <div class="field">
+          <label for="departure">Departure date *</label>
+          <input id="departure" type="date" required>
+        </div>
+        <div class="field">
+          <label for="guests">Number of guests</label>
+          <select id="guests">
+            <option>1 guest</option>
+            <option selected>2 guests</option>
+            <option>3 guests</option>
+            <option>4 guests</option>
+            <option>5+ guests</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="room">Room preference</label>
+          <select id="room">
+            <option>Not sure yet</option>
+            <option>Single room</option>
+            <option>Double room</option>
+            <option>Twin room</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label for="message">Additional message</label>
+          <textarea id="message" placeholder="Tell us anything else about your enquiry..."></textarea>
+        </div>
+      </div>
+      <div class="form-actions">
+        <button class="btn" type="submit">PREPARE ENQUIRY</button>
+        <a class="btn" style="background:#26794e;border-color:#26794e;color:white" href="https://wa.me/27848837671" target="_blank" rel="noopener">WHATSAPP</a>
+      </div>
+      <p class="form-note">Demonstration only: this form does not send or store information, check availability or confirm a reservation. A live enquiry service requires the property's approval and setup.</p>
+      <p id="formMessage" role="status" aria-live="polite" style="margin-top:15px;text-align:center;color:#26794e;font-weight:600"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="footer-top">
+    <div>
+      <h3>Manor Lodge</h3>
+      <p>An independent website concept created to demonstrate a possible digital experience for a guest house in Pinetown.</p>
+    </div>
+    <div>
+      <div class="eyebrow">LOCATION</div>
+      <p>26 Bierbaum Street, The Wolds<br>New Germany, Pinetown<br>KwaZulu-Natal, South Africa</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    INDEPENDENT CONCEPT WEBSITE · NOT COMMISSIONED, OPERATED OR ENDORSED BY MANOR LODGE.
+    <br>Photographs are illustrative stock images. All business information and proposed functionality require management approval.
+  </div>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/27848837671" target="_blank" rel="noopener">WhatsApp enquiry</a>
+
+<script>
+const arrival = document.getElementById('arrival');
+const departure = document.getElementById('departure');
+const today = new Date().toISOString().split('T')[0];
+
+arrival.min = today;
+departure.min = today;
+
+arrival.addEventListener('change', () => {
+  departure.min = arrival.value || today;
+  if (departure.value && departure.value <= arrival.value) {
+    departure.value = '';
+  }
+});
+
+document.getElementById('bookingForm').addEventListener('submit', function(event) {
+  event.preventDefault();
+
+  if (departure.value <= arrival.value) {
+    document.getElementById('formMessage').textContent =
+      'Please choose a departure date after your arrival date.';
+    return;
+  }
+
+  document.getElementById('formMessage').textContent =
+    'Demonstration successful! No booking was made and no information was sent or stored. Contact the property directly to make a real enquiry.';
+});
+</script>
+
+</body>
+</html>
